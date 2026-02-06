@@ -1,0 +1,8 @@
+
+{
+  "name": "Ansyariah Hotel Management System",
+  "description": "A comprehensive hotel management application featuring booking management, check-in/out, payment tracking, employee PIN access, and owner financial dashboards.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
